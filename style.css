@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background: #34495e;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+    transition: 0.3s;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #2c3e50;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+}
+
+/* Tombol Toggle */
+.toggle-btn {
+    position: absolute;
+    left: 240px;
+    top: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+.content {
+    margin-left: 260px;
+    padding: 20px;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Sidebar collapse */
+.sidebar.hidden {
+    left: -250px;
+}
+
+.toggle-btn.move {
+    left: 20px;
+}
+
+.content.move {
+    margin-left: 60px;
+}
